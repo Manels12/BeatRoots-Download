@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transferir BeatRoots</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f1115;
+      color: #f3f4f6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: #181b22;
+      border: 1px solid #262b36;
+      border-radius: 14px;
+      padding: 40px 32px;
+      max-width: 440px;
+      width: 100%;
+      text-align: center;
+    }
+    h1 { font-size: 2rem; margin-bottom: 10px; }
+    p { color: #9ca3af; margin-bottom: 28px; line-height: 1.5; }
+    .buttons { display: flex; flex-direction: column; gap: 12px; }
+    a.btn {
+      display: block;
+      padding: 14px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: opacity 0.15s ease;
+    }
+    a.btn:hover { opacity: 0.9; }
+    .btn-primary { background: #22c55e; color: #052e16; }
+    .btn-secondary { background: #262b36; color: #f3f4f6; }
+    .note {
+      margin-top: 22px;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>BeatRoots</h1>
+    <p>Escolhe a tua plataforma para transferir a aplicação.</p>
+
+    <div class="buttons">
+      <a class="btn btn-primary"
+         href="https://github.com/Manels12/BeatRoots-Download/releases/latest/download/BeatRoots.exe">
+        Transferir para Windows
+      </a>
+
+      <a class="btn btn-secondary"
+         href="https://github.com/Manels12/BeatRoots-Download/releases/latest/download/BeatRoots.apk">
+        Transferir para Android
+      </a>
+    </div>
+
+    <p class="note">
+      A aplicação atualiza-se automaticamente após a instalação.
+    </p>
+  </main>
+</body>
+</html>
